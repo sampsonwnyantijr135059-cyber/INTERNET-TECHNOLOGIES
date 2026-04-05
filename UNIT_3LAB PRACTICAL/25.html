@@ -1,0 +1,106 @@
+<!DOCTYPE <!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="">
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Complex HTML Table</title>
+        <style>
+            table {
+                width: 50%;
+                border-collapse: collapse;
+                margin: 20px;
+            }
+
+            th,
+            td {
+                border: 2px solid black;
+                padding: 10px;
+                text-align: center;
+            }
+
+            table {
+                background-color: #f2f2f2;
+            }
+
+            th {
+                background-color: #4CAF50;
+                color: white;
+            }
+
+            .highlight {
+                background-color: #ffeb3b;
+                font-weight: bold;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h2>Table with Colspan, Rowspan, and Background Color</h2>
+
+        <table>
+            <tr>
+
+                <th colspan="2" rowspan="2">Category / Item</th>
+
+                <th colspan="4">Quarterly Performance</th>
+            </tr>
+            <tr>
+
+                <th>Q1</th>
+                <th>Q2</th>
+                <th>Q3</th>
+                <th>Q4</th>
+            </tr>
+            <tr>
+                <th rowspan="2">Product A</th>
+                <td>Sales</td>
+                <td>100</td>
+                <td>120</td>
+                <td class="highlight">150</td>
+                <td>130</td>
+            </tr>
+            <tr>
+                <td>Growth (%)</td>
+                <td>5%</td>
+                <td>8%</td>
+                <td>10%</td>
+                <td>7%</td>
+            </tr>
+            <tr>
+                <th rowspan="2">Product B</th>
+                <td>Sales</td>
+                <td>90</td>
+                <td>95</td>
+                <td>110</td>
+                <td>105</td>
+            </tr>
+            <tr>
+                <td>Growth (%)</td>
+                <td>3%</td>
+                <td>4%</td>
+                <td>6%</td>
+                <td>5%</td>
+            </tr>
+        </table>
+
+    </body>
+
+    </html>
+
+</html>

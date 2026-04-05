@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body style="text-align: center; font-family: sans-serif;">
+
+    <h3 style="margin-top: 1em;">Click a thumbnail to view the full size image</h3>
+
+    <div id="fullpage"
+        style="display: none; position: fixed; z-index: 9999; top: 0; left: 0; width: 100vw; height: 100vh; background-size: contain; background-repeat: no-repeat; background-position: center center; background-color: rgba(0,0,0,0.9); cursor: pointer;"
+        onclick="hideFullPage()">
+        <img id="expandedImg" src="" alt="Full Size Image"
+            style="max-width: 90%; max-height: 90%; margin: auto; display: block; padding-top: 5vh;">
+    </div>
+
+    <div style="margin-top: 2em;">
+
+        <img src="thumbnail1.jpg" onclick="displayFullSize(this.src)" alt="Image 1 Thumbnail"
+            style="width: 150px; height: 100px; object-fit: cover; border: 2px solid #ddd; border-radius: 4px; padding: 5px; cursor: pointer; margin: 5px;">
+
+
+        <img src="thumbnail2.jpg" onclick="displayFullSize(this.src)" alt="Image 2 Thumbnail"
+            style="width: 150px; height: 100px; object-fit: cover; border: 2px solid #ddd; border-radius: 4px; padding: 5px; cursor: pointer; margin: 5px;">
+
+        <img src="thumbnail3.jpg" onclick="displayFullSize(this.src)" alt="Image 3 Thumbnail"
+            style="width: 150px; height: 100px; object-fit: cover; border: 2px solid #ddd; border-radius: 4px; padding: 5px; cursor: pointer; margin: 5px;">
+
+    </div>
+
+    <script>
+        function displayFullSize(imgSrc) {
+            let fullPage = document.getElementById("fullpage");
+            let expandedImg = document.getElementById("expandedImg");
+
+            expandedImg.src = imgSrc;
+
+            fullPage.style.display = "flex";
+        }
+
+        function hideFullPage() {
+            document.getElementById("fullpage").style.display = "none";
+        }
+    </script>
+</body>
+
+</html>

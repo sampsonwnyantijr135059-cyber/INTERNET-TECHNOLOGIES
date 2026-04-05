@@ -1,0 +1,96 @@
+<!doctype <!DOCTYPE html>
+
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title></title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="">
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html>
+
+    <head>
+        <title>Nested Table Example</title>
+        <style>
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+
+            td,
+            th {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: left;
+            }
+
+            .main-table {
+                background-color: #f2f2f2;
+                /* Light gray background */
+                width: 70%;
+                /* Adjust width as needed */
+                margin: 20px;
+                /* Add some spacing from the edge */
+            }
+
+            .nested-table {
+                background-color: #e6e6e6;
+                /* Slightly darker gray background */
+                width: 100%;
+            }
+        </style>
+    </head>
+
+    <body>
+
+        <h2>HTML Nested Table Structure</h2>
+        <p>This example demonstrates how to embed one table inside a cell of another table.</p>
+
+        <table class="main-table">
+            <tr>
+                <td>
+                    <!-- Content for the first cell of the main table -->
+                    Main table cell 1 (contains a nested table)
+
+                    <!-- Start of the nested table -->
+                    <table class="nested-table">
+                        <tr>
+                            <td>Nested cell 1A</td>
+                            <td>Nested cell 1B</td>
+                        </tr>
+                        <tr>
+                            <td>Nested cell 2A</td>
+                            <td>Nested cell 2B</td>
+                        </tr>
+                    </table>
+
+
+                </td>
+                <td>
+
+                    Main table cell 2
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    Main table cell 3
+                </td>
+                <td>
+                    Main table cell 4
+                </td>
+            </tr>
+        </table>
+
+    </body>
+
+    </html>
+    <script src="" async defer></script>
+</body>
+
+</html>
